@@ -130,7 +130,7 @@
 (function() {
  var topLangs = github.languages.slice(0, 6).map(function(l) { return l.name; });
  var categories = [
-   { title: 'Languages', color: '#a78bfa', items: topLangs },
+   { title: 'Languages', color: '#a78bfa', items: ['Python', 'Java', 'JavaScript', 'HTML'] },
  ];
 
  return (
